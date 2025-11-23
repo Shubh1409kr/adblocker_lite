@@ -1,0 +1,102 @@
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: #f9fafb;
+    color: #1f2937;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 20px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #111827;
+}
+
+p {
+    color: #6b7280;
+    margin: 5px 0 0;
+}
+
+.domain-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.domain-item:last-child {
+    border-bottom: none;
+}
+
+.domain-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.domain-name {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.domain-status {
+    font-size: 12px;
+    margin-top: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 700;
+}
+
+.status-allow {
+    color: #10b981;
+}
+
+.status-block {
+    color: #ef4444;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 6px 12px;
+    border: 1px solid #d1d5db;
+    background: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+button:hover {
+    background: #f3f4f6;
+    border-color: #9ca3af;
+}
+
+.btn-remove {
+    color: #ef4444;
+    border-color: #fca5a5;
+}
+
+.btn-remove:hover {
+    background: #fef2f2;
+    border-color: #ef4444;
+}

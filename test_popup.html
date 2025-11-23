@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popup Test Page</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        button, a { display: inline-block; margin: 10px 0; padding: 10px; background: #eee; border: 1px solid #ccc; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Popup Interception Test</h1>
+    
+    <h3>Scenario 1: window.open()</h3>
+    <button id="btn-open">Open Popup (window.open)</button>
+    
+    <h3>Scenario 2: Link target="_blank"</h3>
+    <a href="https://example.com" target="_blank">Open Example.com (target="_blank")</a>
+
+    <h3>Scenario 3: Delayed window.open (Simulate Ad)</h3>
+    <button id="btn-delayed">Open Delayed Popup (2s)</button>
+
+    <script>
+        document.getElementById('btn-open').onclick = () => {
+            console.log("Attempting window.open...");
+            const w = window.open('https://example.com', '_blank', 'width=500,height=500');
+            console.log("window.open returned:", w);
+        };
+
+        document.getElementById('btn-delayed').onclick = () => {
+            console.log("Waiting 2s...");
+            setTimeout(() => {
+                console.log("Attempting delayed window.open...");
+                window.open('https://example.com', '_blank', 'width=500,height=500');
+            }, 2000);
+        };
+    </script>
+</body>
+</html>
